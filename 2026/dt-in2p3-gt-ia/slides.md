@@ -40,14 +40,16 @@ Fil du deck : axe 1 (sondages, dérogation CNRS), axe 2 (Emmy, mutualisation de 
 <div class="piliers">
 <div><span class="n">Général</span><h4>Sondage IA générative IN2P3</h4><p>Novembre 2026, tous statuts : <b>926 réponses</b>.<br>Rapport prévu février 2027.</p></div>
 <div><span class="n">Électronique</span><h4>Réseau EL2I</h4><p>Sondage spécialisé : <b>42 réponses</b> sur 200.<br><b>15 %</b> utilisent l'IA dans leur conception électronique, à différents niveaux.</p></div>
-<div><span class="n">Mécanique</span><h4>Réseau Méca2I</h4><p>Sondage spécialisé lancé : résultats en attente.</p></div>
+<div><span class="n">Mécanique</span><h4>Réseau Méca2I</h4><p>Sondage spécialisé : <b>53 réponses</b> sur 146.<br><b>56 %</b> utilisent l'IA, dont <b>79 %</b> une IA commerciale, dans différents domaines.</p></div>
 </div>
 
-.note[Taux de réponse plus faible dans les sondages spécialisés des réseaux métiers (20 % pour l'EL2I).]
+.note[Taux de réponse plus faible dans les sondages spécialisés des réseaux métiers (20 % pour l'EL2I, 36 % pour le Méca2I).]
 
 ???
 EL2I (électronique) : 42 réponses sur 200 possibles (20 %) ; 15 % utilisent l'IA dans leur conception électronique, à différents niveaux.
-Méca2I (mécanique) : données du sondage en attente.
+Méca2I (mécanique) : 53 réponses sur 146 (effectif 2025, Mathieu W a peut-être un chiffre à jour), soit environ 36 % ; 56 % utilisent l'IA, dont 79 % une IA commerciale, dans différents domaines.
+Méca2I : plus de 220 comptes 3DExperience.
+Méca2I : rencontre avec Dassault Systèmes le 12 janvier 2027 au sujet d'une IA générative dans CATIA. IA hébergée par DS, accessible en mode hybride avec notre installation sur site ; pour la mise en plan et l'aide à la conception.
 Sondage général : clos le 25 novembre 2026, N = 926.
 
 ---
@@ -329,7 +331,7 @@ Correspondant par labo : proposition ouverte.
 
 .bilan[
 .etape[.t[Sondages] Rapports à partir de début 2027]
-.etape[.t[Expérimentations métiers] Les suivre, par ex. en électronique : conception de cartes, gestion de projet en cycle en V]
+.etape[.t[Expérimentations métiers] Les suivre, par ex. en électronique : conception de cartes, gestion de projet en cycle en V ;<br>en mécanique : IA générative dans CATIA (rencontre avec Dassault Systèmes le 12 janvier 2027)]
 .etape[.t[Inférence mutualisée] Instruire le partenariat ILaaS avec le CC-IN2P3]
 .apres[.t[Lisibilité dans la durée] Une stratégie évolutive pour l'IN2P3]
 ]
@@ -352,4 +354,5 @@ Sondages : rapport sur le sondage général début 2027, peut-être avant pour c
 Organisation : structurer le groupe de travail et son mode de fonctionnement.
 Suivi des offres : Emmy API, ILaaS, dérogation. Besoins, budgets et offres de services évoluent vite : l'objectif de lisibilité suppose un suivi dans la durée.
 Expérimentations électronique (retour du réseau EL2I) : conception de cartes par IA (schéma et routage), gestion de projet (cycle de développement et remontée de cycle en V).
+Expérimentations mécanique (retour du réseau Méca2I) : rencontre avec Dassault Systèmes le 12 janvier 2027 sur une IA générative dans CATIA, hébergée par DS en mode hybride avec l'installation sur site, pour la mise en plan et l'aide à la conception.
 Accompagner le changement : associer formation, groupes de discussion (focus groups) et une politique portée par les hiérarchiques de chaque laboratoire. Prolonge la piste « En parler ouvertement » de la slide précédente.
