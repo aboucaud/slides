@@ -39,14 +39,15 @@ Fil du deck : axe 1 (sondages, dérogation CNRS), axe 2 (Emmy, mutualisation de 
 
 <div class="piliers">
 <div><span class="n">Général</span><h4>Sondage IA générative IN2P3</h4><p>Novembre 2026, tous statuts : <b>926 réponses</b>. Rapport prévu début 2027.</p></div>
-<div><span class="n">Mécanique</span><h4>Réseau Méca-CNRS</h4><p>Sondage spécialisé : .a-verifier[XX réponses].</p></div>
-<div><span class="n">Électronique</span><h4>Réseau métier</h4><p>Sondage spécialisé : .a-verifier[XX réponses].</p></div>
+<div><span class="n">Mécanique</span><h4>Réseau Méca2I</h4><p>Sondage spécialisé : résultats en attente.</p></div>
+<div><span class="n">Électronique</span><h4>Réseau EL2I</h4><p>Sondage spécialisé : <b>42 réponses</b> sur 200 possibles (20 %). <b>15 %</b> utilisent l'IA dans leur conception électronique, à différents niveaux.</p></div>
 </div>
 
-.note[Taux de réponse plus faible dans les sondages spécialisés des réseaux métiers.]
+.note[Taux de réponse plus faible dans les sondages spécialisés des réseaux métiers (20 % pour l'EL2I).]
 
 ???
-COMPLÉTER le nombre de réponses des sondages mécanique et électronique (contour pointillé à l'écran tant que .a-verifier est présent).
+EL2I (électronique) : 42 réponses sur 200 possibles (20 %) ; 15 % utilisent l'IA dans leur conception électronique, à différents niveaux.
+Méca2I (mécanique) : données du sondage en attente.
 Sondage général : clos le 25 novembre 2026, N = 926.
 
 ---
@@ -322,12 +323,33 @@ Correspondant par labo : proposition ouverte.
 
 # Les prochaines étapes du GT
 
+.cols-even[
+.col[
+#### Au sein du GT
+
 .bilan[
-.etape[.t[Sondages] Rapport sur le sondage général début 2027, peut-être avant pour certains sondages spécialisés]
-.etape[.t[Organisation] Structurer le groupe de travail et son mode de fonctionnement]
+.etape[.t[Sondages] Rapports à partir de début 2027]
+.etape[.t[Expérimentations métiers] Les suivre, par ex. en électronique : conception de cartes, gestion de projet en cycle en V]
 .etape[.t[Inférence mutualisée] Instruire le partenariat ILaaS avec le CC-IN2P3]
-.apres[.t[Lisibilité dans la durée] Suivre les offres (Emmy API, ILaaS, dérogation) et les besoins, et proposer une stratégie évolutive pour l'IN2P3]
+.apres[.t[Lisibilité dans la durée] Une stratégie évolutive pour l'IN2P3]
+]
+]
+.col[
+#### Accompagner le changement
+
+.bilan[
+.etape[.t[Formation] Générale et spécialisée par métier]
+.etape[.t[Groupes de discussion] *Focus groups* au sein des métiers]
+.apres[.t[Politique portée par la hiérarchie] Dans chaque laboratoire]
+]
+
+.note[**Objectif** : avancer ensemble, réduire les disparités actuelles entre développements avec et sans IA, et converger vers des pratiques communes.]
+]
 ]
 
 ???
-Besoins, budgets et offres de services évoluent vite : l'objectif de lisibilité suppose un suivi dans la durée.
+Sondages : rapport sur le sondage général début 2027, peut-être avant pour certains sondages spécialisés.
+Organisation : structurer le groupe de travail et son mode de fonctionnement.
+Suivi des offres : Emmy API, ILaaS, dérogation. Besoins, budgets et offres de services évoluent vite : l'objectif de lisibilité suppose un suivi dans la durée.
+Expérimentations électronique (retour du réseau EL2I) : conception de cartes par IA (schéma et routage), gestion de projet (cycle de développement et remontée de cycle en V).
+Accompagner le changement : associer formation, groupes de discussion (focus groups) et une politique portée par les hiérarchiques de chaque laboratoire. Prolonge la piste « En parler ouvertement » de la slide précédente.
