@@ -1,6 +1,6 @@
 class: cover
 
-# GT IA agentique à l'IN2P3
+# GT IA pour la conception à l'IN2P3
 
 .grade[Réunion des directeurs techniques IN2P3, 15 décembre 2026]
 
@@ -15,7 +15,7 @@ Viser 15 min de présentation, le reste en discussion.
 
 ---
 
-# Les trois axes du GT IA pour la conception
+# Les trois axes du GT
 
 .kicker[Un sujet en constante évolution : chaque nouveau modèle change ce qui est possible, le travail du GT s'inscrit dans la durée]
 
@@ -38,9 +38,9 @@ Fil du deck : axe 1 (sondages, dérogation CNRS), axe 2 (Emmy, mutualisation de 
 .axe[Axe 1 · État des lieux des usages]
 
 <div class="piliers">
-<div><span class="n">Général</span><h4>Sondage IA générative IN2P3</h4><p>Novembre 2026, tous statuts : <b>926 réponses</b>. Rapport prévu début 2027.</p></div>
-<div><span class="n">Mécanique</span><h4>Réseau Méca2I</h4><p>Sondage spécialisé : résultats en attente.</p></div>
-<div><span class="n">Électronique</span><h4>Réseau EL2I</h4><p>Sondage spécialisé : <b>42 réponses</b> sur 200 possibles (20 %). <b>15 %</b> utilisent l'IA dans leur conception électronique, à différents niveaux.</p></div>
+<div><span class="n">Général</span><h4>Sondage IA générative IN2P3</h4><p>Novembre 2026, tous statuts : <b>926 réponses</b>.<br>Rapport prévu février 2027.</p></div>
+<div><span class="n">Électronique</span><h4>Réseau EL2I</h4><p>Sondage spécialisé : <b>42 réponses</b> sur 200.<br><b>15 %</b> utilisent l'IA dans leur conception électronique, à différents niveaux.</p></div>
+<div><span class="n">Mécanique</span><h4>Réseau Méca2I</h4><p>Sondage spécialisé lancé : résultats en attente.</p></div>
 </div>
 
 .note[Taux de réponse plus faible dans les sondages spécialisés des réseaux métiers (20 % pour l'EL2I).]
